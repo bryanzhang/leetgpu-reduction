@@ -1,5 +1,7 @@
 # leetgpu-reduction
 
+> **Deprecated:** this repository has moved to [bryanzhang/leetgpu-cuda](https://github.com/bryanzhang/leetgpu-cuda/tree/main/reduction), directory `reduction/`, with its full history. It is archived and no longer updated.
+
 A local stand-in for the LeetGPU [Reduction](https://leetgpu.com/challenges/reduction) judge,
 for iterating without using the daily submission limit.
 
